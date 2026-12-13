@@ -6,6 +6,10 @@ A personal Japanese learning webapp with daily timed sessions, flashcards, multi
 **Storage:** Browser localStorage (no backend needed)
 **Hosting:** QNAP NAS TS-233 (ARM64) via Docker Compose
 
+## App preview
+
+![LearnJapanese home screen on mobile](docs/screenshots/learnjapanese-home.png)
+
 ---
 
 ## Features
